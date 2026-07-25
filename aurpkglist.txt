@@ -1,4 +1,6 @@
 brave-bin
+csakura
+csakura-debug
 gns3-gui-2
 m64py
 yay

@@ -9,6 +9,7 @@ bluez-deprecated-tools
 bluez-utils
 btop
 cava
+chromium
 code
 dhclient
 dhcpcd
